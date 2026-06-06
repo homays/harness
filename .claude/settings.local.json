@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(find:*)",
+      "WebFetch(domain:spring.io)",
+      "WebFetch(domain:central.sonatype.com)",
+      "Bash(mvn:*)",
+      "Bash(curl:*)",
+      "WebFetch(domain:www.yuque.com)",
+      "Bash(npm search:*)",
+      "Bash(jar tf:*)"
+    ]
+  }
+}
